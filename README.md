@@ -4,6 +4,9 @@ A small end-to-end example pipeline that uses [DNABERT-2](https://huggingface.co
 embeddings of cell-free DNA (cfDNA) fragment sequences to classify fragments
 into two classes (e.g. "case" vs. "control") with SVM / XGBoost.
 
+Originally developed as a course project for **MIE1520: Learning with Graphs
+and Sequences**.
+
 This repo is a portfolio/demo version of a real analysis pipeline: sample
 identifiers, institution-specific paths, and raw sequencing data have all
 been removed or genericized, and it uses relative paths throughout so it
